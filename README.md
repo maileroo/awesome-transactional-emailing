@@ -5,6 +5,7 @@ This is a list of awesome transactional emailing services listed by minimal plan
 | Name                                                       	| Minimal Plan                                                      	| Free 	|
 |------------------------------------------------------------	|-------------------------------------------------------------------	|------	|
 | [Maileroo](https://maileroo.com)                           	| [Basic](https://maileroo.com/pricing) ($10/mo)                     	| Yes  	|
+| [Cloudy.Email](https://www.cloudy.email/)                  	| [Lite](https://app.cloudy.email/docs/pricing.html) ($1/mo)         	| No   	|
 | [Elma](https://elma.sh)                                   	| [Starter](https://elma.sh/pricing) ($5/mo)                        	| Yes  	|
 | [Mailkube](https://mailkube.com)                           	| [Launch](https://mailkube.com/pricing) ($6/mo)                     	| Yes  	|
 | [SpacePost](https://spacepost.dev)                         	| [Pro](https://spacepost.dev/pricing) (€9/mo)                       	| Yes  	|
