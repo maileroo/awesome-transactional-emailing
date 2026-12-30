@@ -19,6 +19,7 @@ This is a list of awesome transactional emailing services listed by minimal plan
 | [Mailgun](https://www.mailgun.com)                         	| [Foundation](https://www.mailgun.com/pricing/) ($35/mo)           	| No   	|
 | [Amazon SES](https://aws.amazon.com/ses/)                  	| [Pay As You Go](https://aws.amazon.com/ses/pricing/)              	| Yes  	|
 | [Lettermint](https://lettermint.co)                        	| [Starter](https://lettermint.co/pricing) (€10/mo)           	      | Yes  	|
+| [İletops](https://iletops.com/en)                          	| [Başlangıç](https://iletops.com/paketler) (₺750/mo + VAT)          	| Yes (testing only)  	|
 
 
 ## Contributing
